@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme static {
+  --font-sans: "Noto Sans KR", "Noto Sans CJK KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+
+  --color-panel: #1c1c1c;
+  --color-normal: #00ffcc;
+  --color-caution: #ffcc00;
+  --color-critical: #ff4d4d;
+
+  --shadow-panel: 0 0 20px rgb(0 255 204 / 0.2);
+  --shadow-field: inset 0 0 8px rgb(0 255 204 / 0.3);
+  --shadow-alert: 0 0 10px rgb(255 77 77 / 0.6);
+  --text-shadow-glow: 0 0 10px rgb(0 255 204 / 0.8);
+}
